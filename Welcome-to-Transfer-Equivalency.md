@@ -1,0 +1,1 @@
+Welcome to Transfer Equivalency! You’re about to give your prospective students, transfer students, admissions counselors and registrars new tools to understand how courses transfer between external institutions and your institution.
