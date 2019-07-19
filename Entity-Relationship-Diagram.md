@@ -1,0 +1,1 @@
+![ERD](https://raw.githubusercontent.com/SFDO-Sprint-2019-Detroit/transfer-equivalency/master/diagrams/ERD.png)
