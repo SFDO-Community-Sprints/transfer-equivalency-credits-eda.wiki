@@ -35,3 +35,10 @@ CumulusCI is an open source project supported by Salesforce.org. Useful links:
 * Technical Documentation (http://cumulusci.readthedocs.io/)
 * How to use it in the customer or partner context (https://github.com/SFDO-Sprint-2019-Detroit/CumulusCI-Process-for-Customers-and-Partners)
 
+## Data Sets
+
+A data set was created to pre-populate the environment with test dummy data. A script copies the data from an SQL database into the org. It can be found on the dev_config/data (https://github.com/SFDO-Sprint-2019-Detroit/transfer-equivalency/tree/master/dev_config/data)folder
+
+Creating a data set with examples of course transfer records is included under next steps.
+
+
