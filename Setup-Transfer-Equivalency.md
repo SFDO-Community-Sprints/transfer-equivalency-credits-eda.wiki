@@ -10,7 +10,7 @@ Pre-requisite: You should already be using the Courses, Program Plans, and Plan 
 
 Step 1: Install the Transfer Equivalency app
 
-Step 2: Follow the* Verify Profile Access for Transfer Equivalency* section below
+Step 2: Follow the **Verify Profile Access for Transfer Equivalency** section below
 
 Step 3: Update all of your existing Course records to use the “Internal” record type.
 
