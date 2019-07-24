@@ -20,7 +20,7 @@ Step 4: External educational institutions should be created as Educational Insti
 
 After these steps are completed, you’re now ready to start creating External Courses and Course Transfer records. See the *Use Cases* section below for data examples.
 
-## Verify profile access for transfer equivalency
+## Verify Profile Access for Transfer Equivalency
 
 * Update admin profile & other relevant profiles to have the correct permissions to the "Available for Course Transfers" checkbox field
 * Update admin profile & other relevant profiles to have the correct permissions on the Course Transfers object and fields
@@ -45,7 +45,7 @@ If your machine is setup with CumulusCI, you can clone the repository and run th
 
 ## Data Sets
 
-A data set was created to pre-populate the environment with test dummy data. A script copies the data from an SQL database into the org. It can be found on the dev_config/data (https://github.com/SFDO-Sprint-2019-Detroit/transfer-equivalency/tree/master/dev_config/data)folder
+A data set was created to pre-populate the environment with test dummy data. A script copies the data from an SQL database into the org. It can be found on the dev_config/data (https://github.com/SFDO-Sprint-2019-Detroit/transfer-equivalency/tree/master/dev_config/data) folder
 
 Creating a data set with examples of course transfer records is included under next steps.
 
