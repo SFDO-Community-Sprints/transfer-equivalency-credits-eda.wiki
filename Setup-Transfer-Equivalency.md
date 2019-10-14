@@ -18,7 +18,7 @@ Step 3: Update all of your existing Course records to use the "Internal" record 
 
 Step 4: External educational institutions should be created as Educational Institution record type with the "Available for Course Transfers" checkbox checked.
 
-After these steps are completed, you’re now ready to start creating External Courses and Course Transfer records. See the *Use Cases* section below for data examples.
+After these steps are completed, you’re now ready to start creating External Courses and Course Transfer records. See the [Use Cases](https://github.com/SFDO-Sprint-2019-Detroit/transfer-equivalency/wiki/Use-Cases) page for data examples.
 
 ## Verify Profile Access for Transfer Equivalency
 
