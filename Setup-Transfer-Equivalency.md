@@ -38,14 +38,12 @@ CumulusCI is an open source project supported by Salesforce.org. Useful links:
 
 If your machine is setup with CumulusCI, you can clone the repository and run the following commands to set up a new scratch org with the Transfer Equivalency code:
 1. Run `cci flow run dev_org --org dev`
-2. Follow the **Verify Profile Access for Transfer Equivalency** section above
+2. Follow the **Verify Profile Access for Transfer Equivalency** section above for page layouts
 3. Load some basic Account, Program Plan, and Plan Requirement data into the org by running `cci task run test_data_dev_org --org dev`
- 
-    * Until the data is corrected you may first need to go to the EDA Settings "Program Plans" tab and disable the "Validate Program Plan for Nested Plan Requirements" setting for all data to load without errors.
 
 ## Data Sets
 
-A data set was created to pre-populate the environment with test dummy data. A script copies the data from an SQL database into the org. It can be found on the dev_config/data (https://github.com/SFDO-Sprint-2019-Detroit/transfer-equivalency/tree/master/dev_config/data) folder
+A data set was created to pre-populate the environment with test dummy data. A script copies the data from an SQL database into the org. It can be found on the dev_config/data (https://github.com/SFDO-Sprint-2019-Philadelphia/transfer-equivalency/tree/master/dev_config/data) folder
 
 Creating a data set with examples of course transfer records is included under next steps.
 
