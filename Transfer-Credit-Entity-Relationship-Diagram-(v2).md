@@ -1,2 +1,2 @@
 ERD Version 2 (created at the Philly Sprint and scaled to additional EDA objects in June 2021)
-![Transfer Credit ERD v2](https://drive.google.com/file/d/1yC-Eevvvoo83XVJ6kdx4BYgtz-5i4squ/view?usp=sharing)
+![Transfer Credit ERD v2](https://drive.google.com/file/d/1T74AfF6nH39Q3jQ8B6q6gmbRRnwBjTe3/view?usp=sharing)
