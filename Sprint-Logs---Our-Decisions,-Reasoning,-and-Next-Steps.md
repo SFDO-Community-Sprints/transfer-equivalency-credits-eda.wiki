@@ -1,3 +1,5 @@
+Here's a record of what was accomplished in each sprint.
+
 # 2021 October Sprint (Virtual)
 We had two workflows: Dev and Doc
 
