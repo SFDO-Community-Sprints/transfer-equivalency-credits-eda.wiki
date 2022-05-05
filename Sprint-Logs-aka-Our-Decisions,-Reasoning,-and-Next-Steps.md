@@ -1,5 +1,35 @@
 Here's a record of what was accomplished in each sprint.
 
+# 2022 May Sprint (Virtual)
+
+We focused on updating the architecture/configuration and the UI.
+
+* Changed the name of the custom object from Transfer Course to Personal Program Plan Course
+
+* Created a custom lookup field from Personal Program Plan Course to Education History
+
+* Created custom date fields on the Education History object: Unofficial In Progress, Unofficial Degree Awarded, Official In Progress, Official Final No Degree, and Official Degree Awarded
+
+* Updated the ERD, creating two versions: One that uses Student Success Hub objects and one that uses custom objects. 
+
+  ** Note: These objects are called the same thing to keep the custom objects closely aligned to the Student Success Hub objects, which will make it easier to transition from custom objects to Student Success Hub objects in the future.
+
+  ** Transfer Credit ERD - Student Success Hub version: https://github.com/SFDO-Community-Sprints/transfer-equivalency-credits-eda/blob/master/Transfer%20Credit%20ERD%20-%20Student%20Success%20Hub%20Version.png
+
+  ** Transfer Credit ERD - Custom Object version: https://github.com/SFDO-Community-Sprints/transfer-equivalency-credits-eda/blob/00c9d058e51ca30873d40a0b1cfc2b46e6d4b303/Transfer%20Credit%20ERD%20-%20Custom%20Object%20Version%20(No%20Student%20Success%20Hub).png
+
+* Based on the Screen Flow proof of concept, we drafted a screen flow to serve as the interface for students and staff to detail transcripts.
+
+* Created a process map for the Screen Flow.
+  ** Transfer Credit Process Map: https://lucid.app/lucidchart/7b54a127-468b-412f-9207-906b66d290e0/edit?beaconFlowId=F10F5F7FF022A1B2&invitationId=inv_3b1b7676-fc5d-43a9-a743-154d616a2a34&page=0_0#
+
+Next Steps
+
+1. Update sample data: Remove the Registrar Office record to which the Course object's Department field looks up to, so that it looks up directly to the Educational Institution Account.
+
+2. Create a second version that will work with Student Success Hub objects.
+
+
 # 2021 October Sprint (Virtual)
 We had two workflows: Dev and Doc
 
