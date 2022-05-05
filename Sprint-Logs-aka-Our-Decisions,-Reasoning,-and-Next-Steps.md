@@ -21,6 +21,7 @@ We focused on updating the architecture/configuration and the UI.
 * Based on the Screen Flow proof of concept, we drafted a screen flow to serve as the interface for students and staff to detail transcripts.
 
 * Created a process map for the Screen Flow.
+
   ** Transfer Credit Process Map: https://lucid.app/lucidchart/7b54a127-468b-412f-9207-906b66d290e0/edit?beaconFlowId=F10F5F7FF022A1B2&invitationId=inv_3b1b7676-fc5d-43a9-a743-154d616a2a34&page=0_0#
 
 Next Steps
