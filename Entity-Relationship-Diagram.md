@@ -2,7 +2,7 @@
 
 With the release of Education Cloud - and because Student Success Hub will no longer be sold - we are back to one ERD. That said, we did work on a crosswalk between Education Data Architecture objects and Education Cloud objects. We anticipate we will have a second ERD for Education Cloud as we move forward with the solution.
 
-![Transfer Credit Entity Relationship Diagram for EDA](https://user-images.githubusercontent.com/28808003/228937261-56fbf2f1-323d-4fe1-bea7-8e4e24f95383.png)
+[Transfer Credit ERD.pdf](https://github.com/SFDO-Community-Sprints/transfer-equivalency-credits-eda/files/11115138/Transfer.Credit.ERD.pdf)
 
 
 ## May 2022 ERDs
