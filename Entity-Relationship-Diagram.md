@@ -1,3 +1,10 @@
+## March 2023 ERD
+
+With the release of Education Cloud - and because Student Success Hub will no longer be sold - we are back to one ERD. That said, we did work on a crosswalk between Education Data Architecture objects and Education Cloud objects. We anticipate we will have a second ERD for Education Cloud as we move forward with the solution.
+
+![Transfer Credit Entity Relationship Diagram for EDA](https://user-images.githubusercontent.com/28808003/228935429-7b1b2c20-5c97-4d3d-b23b-d1ee37de563d.png)
+
+
 ## May 2022 ERDs
 
 Now, there are two ERDs. One is a version that uses custom objects. The other is a version that uses objects available only in the Student Success Hub product. The custom object version uses the same name as the Student Success Hub version to keep them aligned. That way, if a school uses the custom version, it will be an easy migration to Student Success Hub if they later license that product.
